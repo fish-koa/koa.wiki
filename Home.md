@@ -1,1 +1,4 @@
-Welcome to the koa wiki!
+Koa有两个核心
+
+- 洋葱模型
+- ctx对象
